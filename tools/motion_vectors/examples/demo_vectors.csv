@@ -1,0 +1,3 @@
+feature_id,epoch_ma,anchor_lon,anchor_lat,bearing_deg,velocity_mm_yr,model,source
+synthetic-A,2,0,0,90,5,DEMO_SYNTHETIC_ONLY,example data; not an observation
+synthetic-B,10,10,5,180,2,DEMO_SYNTHETIC_ONLY,example data; not an observation
