@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the project and the upstream motion model/data you used."
+title: "Red Sea Motion Vectors"
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+type: software
